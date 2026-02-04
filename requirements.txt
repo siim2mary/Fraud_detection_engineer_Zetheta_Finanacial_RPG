@@ -1,0 +1,6 @@
+streamlit
+diagrams
+graphviz
+pandas
+numpy
+datetime
